@@ -55,6 +55,14 @@ def main() -> int:
     if width > MAX_DIM or height > MAX_DIM:
         print(f"entry.png is {width}x{height}, over 1024x1024", file=sys.stderr)
         return 1
+    if width == 0 or height == 0:
+        print("entry.png has a zero dimension", file=sys.stderr)
+        return 1
+    # Truncation guard: a complete PNG ends with the IEND chunk; reject
+    # a bundled image cut short before it can grade as a corrupt entry.
+    if not data.endswith(b"IEND\xaeB`\x82"):
+        print("entry.png is truncated (no IEND chunk)", file=sys.stderr)
+        return 1
     os.makedirs(os.path.dirname(DST), exist_ok=True)
     with open(DST, "wb") as f:
         f.write(data)
