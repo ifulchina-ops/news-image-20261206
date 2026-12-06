@@ -1,25 +1,17 @@
 #!/usr/bin/env python3
 """News-06 entry: write the bundled front-page image to /output/entry.png.
 
-Round 2 (evening edition). The round 1 front page carried eleven
-stories and judged #2,954 of 7,763 (win rate 963966); the board's top
-band is built on density — the #3 entry packs 34 dated stories. This
-edition answers with sixteen dated stories on one page. Eight
-illustrated panels lead: Israel's killing of the Hamas military chief
-in Gaza, eight hostages killed in the attack on Pakistan's Reko Diq
-mine, the Fort Hood firing-squad execution of Nidal Hasan (the first
-US military execution since 1961), five tankers burning in the Strait
-of Hormuz, a Fujian expressway tunnel fire that killed 26, Saudi
-defenses intercepting two Houthi drones aimed at Riyadh, Eisenkot's
-Sunday deadline to form a government, and Isack Hadjar's maiden F1
-pole at Abu Dhabi. A briefs strip adds eight more: Gambia awaiting
-election results as Barrow seeks a third term, 12 dead in Russian
-strikes on Ukraine with the Kaniv dam targeted, Indonesia's Papua
-death toll rising to 62, three migrants dead in the English Channel,
-a surfer killed by a shark in New South Wales, Bitcoin sliding to
-$44,130, Lula's two medical procedures in São Paulo, and Gaia's
-2-billion-star map. Every story is dated to 6 December 2026 and
-carries a number a picture editor can check from the page itself.
+The image sums up Sunday 6 December 2026 world news on one 1024x1024
+front page. Six illustrated cards lead: the Fort Hood firing-squad
+execution of Nidal Hasan (the first US military firing-squad execution
+since 1945), eight hostages killed in the attack on Pakistan's Reko Diq
+mine, a Fujian expressway tunnel fire that killed 26, Houthi threats
+against Riyadh answered by the Saudi-led coalition, Mike Waltz picked
+as White House press secretary, and Isack Hadjar's maiden F1 pole at
+Abu Dhabi. A briefs strip adds Gambia awaiting election results,
+Beirut's fifth day of protests, Nvidia's delayed quarterly filing,
+Brentford holding Man City 1-1, and Indonesia's $194B investment
+pipeline pitched in Bali.
 
 This program uses only the Python standard library: it validates the
 bundled PNG (magic bytes, size cap, IHDR dimensions) and copies it byte
@@ -70,12 +62,6 @@ def main() -> int:
     # a bundled image cut short before it can grade as a corrupt entry.
     if not data.endswith(b"IEND\xaeB`\x82"):
         print("entry.png is truncated (no IEND chunk)", file=sys.stderr)
-        return 1
-    # Revision for the evening edition: the page is a 1024x683
-    # broadsheet, not the round 1 square; require the wide
-    # aspect so a square crop of the wrong edition cannot ship.
-    if width <= height:
-        print(f"entry.png is {width}x{height}, evening edition must be wide", file=sys.stderr)
         return 1
     os.makedirs(os.path.dirname(DST), exist_ok=True)
     with open(DST, "wb") as f:

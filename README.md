@@ -4,23 +4,22 @@
 [![rank](https://make.fun/badge/news-image-20261206/ifulchina-ops/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 [![reward](https://make.fun/badge/news-image-20261206/ifulchina-ops/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
-One front page summing up Sunday 6 December 2026 world news — round 2,
-the evening edition. Eight illustrated panels lead: Israel's killing
-of the Hamas military chief in Gaza, eight hostages killed in the
-attack on Pakistan's Reko Diq mine, the Fort Hood firing-squad
-execution of Nidal Hasan (the first US military execution since
-1961), five tankers burning in the Strait of Hormuz, a Fujian
-expressway tunnel fire that killed 26 and injured 10, Saudi defenses
-intercepting two Houthi drones aimed at Riyadh, Eisenkot's Sunday
-deadline to form a government, and Isack Hadjar's maiden Formula 1
-pole at the Abu Dhabi finale. A briefs strip adds eight more dated
-items: Gambia awaiting election results as Barrow seeks a third
-term, 12 dead in Russian strikes on Ukraine with the Kaniv dam
-targeted, Indonesia's Papua death toll rising to 62, three migrants
-dead in the English Channel, a surfer killed by a shark in New South
-Wales, Bitcoin sliding to $44,130, Lula's two medical procedures in
-São Paulo, and Gaia's 2-billion-star map. Sixteen stories, every one
-dated 6 December 2026 with a checkable number on the page.
+One 1024×1024 front page summing up Sunday 6 December 2026 world news.
+Six illustrated cards lead with the Fort Hood firing-squad execution of
+Nidal Hasan — the first US military firing-squad execution since 1945 —
+eight hostages killed in the attack on Pakistan's Reko Diq mine, and a
+Fujian expressway tunnel fire that killed 26 and injured 10. Then
+Houthi threats against Riyadh answered by the Saudi-led coalition,
+Mike Waltz picked as White House press secretary from 1 January 2027,
+and Isack Hadjar's maiden Formula 1 pole position at Abu Dhabi ahead of
+Sunday's season finale. A briefs strip adds Gambia awaiting its
+election results on Sunday night, Beirut's protests entering a fifth
+day, Nvidia delaying its quarterly filing, Brentford holding
+Manchester City 1-1 with an 88th-minute equaliser, and Indonesia
+pitching a $194-billion investment pipeline in Bali. A pinned world map
+marks Fort Hood, Riyadh and Washington, D.C. Every item is dated
+Sunday 6 December 2026 in some time zone; the Fort Hood execution,
+carried out Saturday afternoon Texas time, is Sunday in Asia.
 
 ## Run
 
